@@ -1,4 +1,8 @@
-﻿## [2.1.84.7868]
+﻿## [2.1.84.7869]
+
+- Re-homologação Salgueiro/PE, mudança de padrão TRESTECNOSUP para INTERSOL20
+
+## [2.1.84.7868]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
 
@@ -5329,6 +5333,7 @@ Para mais informações, acesse: https://atendimento.tecnospeed.com.br/hc/pt-br/
 ## [10.0.68.6834]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
