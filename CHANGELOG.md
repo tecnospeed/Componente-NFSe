@@ -1,4 +1,9 @@
-﻿## [2.1.84.7869]
+﻿## [3.1.85.7870]
+
+- Re-homologação Dois Pirapora do Bom Jesus/SP, mudança padrão SIMPLISS LAYOUT NACIONAL
+- Re-homologação Rosana/SP, mudança de padrão FIORILLI para FIORILLI20
+
+## [2.1.84.7869]
 
 - Re-homologação Salgueiro/PE, mudança de padrão TRESTECNOSUP para INTERSOL20
 
@@ -5333,6 +5338,7 @@ Para mais informações, acesse: https://atendimento.tecnospeed.com.br/hc/pt-br/
 ## [10.0.68.6834]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
