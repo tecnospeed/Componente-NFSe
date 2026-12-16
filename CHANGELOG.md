@@ -1,4 +1,10 @@
-﻿## [3.1.85.7870]
+﻿## [3.1.86.7872]
+
+- Re-homologação SANTO ANASTÁCIO/SP, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação GUARAREMA/SP, mudança de padrão GINFES para GISSONLINE
+- Re-homologação ESMERALDAS/MG, mudança de padrão FIORILLI para FIORILLI20
+
+## [3.1.85.7870]
 
 - Re-homologação Dois Pirapora do Bom Jesus/SP, mudança padrão SIMPLISS LAYOUT NACIONAL
 - Re-homologação Rosana/SP, mudança de padrão FIORILLI para FIORILLI20
@@ -5338,6 +5344,7 @@ Para mais informações, acesse: https://atendimento.tecnospeed.com.br/hc/pt-br/
 ## [10.0.68.6834]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
