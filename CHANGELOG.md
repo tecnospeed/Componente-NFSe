@@ -1,4 +1,16 @@
-﻿## [3.1.86.7872]
+﻿## [3.1.87.7873]
+
+- Re-homologação IPUÃ/SP, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação PEDREIRAS/MA, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação SANTOS DUMONT/MG, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação TAILANDIA/PA, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação AÇAILÂNDIA/MA, mudança de padrão INTERSOL para NACIONAL
+- Re-homologação BARBALHA/CE, mudança de padrão INTERSOL para INTERSOL20
+- Re-homologação ITABAIANA/PB, mudança de padrão SIAM para ELMARWS
+- Re-homologação GUARARAPES/SP, mudança de padrão FIORILLI para FIORILLI20
+- Re-homologação ABAETÉ/MG, mudança de padrão FIORILLI para FIORILLI20
+
+## [3.1.86.7872]
 
 - Re-homologação SANTO ANASTÁCIO/SP, mudança de padrão FIORILLI para FIORILLI20
 - Re-homologação GUARAREMA/SP, mudança de padrão GINFES para GISSONLINE
@@ -5344,6 +5356,7 @@ Para mais informações, acesse: https://atendimento.tecnospeed.com.br/hc/pt-br/
 ## [10.0.68.6834]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
