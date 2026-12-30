@@ -1,4 +1,8 @@
-﻿## [3.1.87.7873]
+﻿## [3.1.88.7875]
+
+* Corre&ccedil;&otilde;es e melhorias diversos.
+
+## [3.1.87.7873]
 
 - Re-homologação IPUÃ/SP, mudança de padrão FIORILLI para FIORILLI20
 - Re-homologação PEDREIRAS/MA, mudança de padrão FIORILLI para FIORILLI20
@@ -5356,6 +5360,7 @@ Para mais informações, acesse: https://atendimento.tecnospeed.com.br/hc/pt-br/
 ## [10.0.68.6834]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
